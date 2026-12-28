@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://youg982012-hue.github.io/shophangeoreum/sitemap.xml

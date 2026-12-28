@@ -1,0 +1,35 @@
+{
+    "name": "샵한걸음",
+    "short_name": "샵한걸음",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0F4C4C",
+    "theme_color": "#0F4C4C",
+    "description": "금호동 미용 매장을 가까운 순으로 보여줍니다.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

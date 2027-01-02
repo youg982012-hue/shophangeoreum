@@ -1,7 +1,7 @@
 {
     "source":  "서울 열린데이터광장 - 서울시 성동구 미용업 인허가 정보",
     "sourceUrl":  "https://data.seoul.go.kr/dataList/OA-17905/S/1/datasetView.do",
-    "builtAt":  "2027-01-01",
+    "builtAt":  "2027-01-02",
     "shops":  [
                   {
                       "id":  "3030000-211-2023-00047",
@@ -302,6 +302,21 @@
                       "lng":  127.020444,
                       "licensedAt":  "2022-03-15",
                       "sourceKind":  "네일미용업",
+                      "combined":  false,
+                      "verified":  false
+                  },
+                  {
+                      "id":  "3030000-222-2026-00003",
+                      "name":  "네일핌피",
+                      "categories":  [
+                                         "nail"
+                                     ],
+                      "address":  "성동구 독서당로 325-2, 2층 (금호동3가)",
+                      "phone":  "",
+                      "lat":  37.548233,
+                      "lng":  127.025402,
+                      "licensedAt":  "2026-12-30",
+                      "sourceKind":  "네일미용업, 화장ㆍ분장 미용업",
                       "combined":  false,
                       "verified":  false
                   },
@@ -1647,21 +1662,6 @@
                       "verified":  false
                   },
                   {
-                      "id":  "3030000-213-2000-00012",
-                      "name":  "이상희헤어팝",
-                      "categories":  [
-                                         "hair"
-                                     ],
-                      "address":  "성동구 동호로 102, 두산아파트 상가동 1층 115호 (금호동3가)",
-                      "phone":  "02-2232-2983",
-                      "lat":  37.549963,
-                      "lng":  127.016439,
-                      "licensedAt":  "2000-06-22",
-                      "sourceKind":  "종합미용업",
-                      "combined":  true,
-                      "verified":  false
-                  },
-                  {
                       "id":  "3030000-213-2011-00012",
                       "name":  "이상희헤어팝",
                       "categories":  [
@@ -1672,6 +1672,21 @@
                       "lat":  37.549963,
                       "lng":  127.016439,
                       "licensedAt":  "2011-06-29",
+                      "sourceKind":  "종합미용업",
+                      "combined":  true,
+                      "verified":  false
+                  },
+                  {
+                      "id":  "3030000-213-2000-00012",
+                      "name":  "이상희헤어팝",
+                      "categories":  [
+                                         "hair"
+                                     ],
+                      "address":  "성동구 동호로 102, 두산아파트 상가동 1층 115호 (금호동3가)",
+                      "phone":  "02-2232-2983",
+                      "lat":  37.549963,
+                      "lng":  127.016439,
+                      "licensedAt":  "2000-06-22",
                       "sourceKind":  "종합미용업",
                       "combined":  true,
                       "verified":  false
@@ -1852,21 +1867,6 @@
                       "lat":  37.551857,
                       "lng":  127.027116,
                       "licensedAt":  "2014-06-17",
-                      "sourceKind":  "일반미용업",
-                      "combined":  false,
-                      "verified":  false
-                  },
-                  {
-                      "id":  "3030000-211-2019-00011",
-                      "name":  "조헤어",
-                      "categories":  [
-                                         "hair"
-                                     ],
-                      "address":  "성동구 금호로 40, 상가동 제지2층 20-3호 (금호동4가, 힐스테이트 서울숲리버)",
-                      "phone":  "",
-                      "lat":  37.546803,
-                      "lng":  127.026565,
-                      "licensedAt":  "2019-07-04",
                       "sourceKind":  "일반미용업",
                       "combined":  false,
                       "verified":  false
